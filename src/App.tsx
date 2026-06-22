@@ -2,10 +2,10 @@ import React, { useContext, useRef, useState, DragEvent, useEffect } from 'react
 import { unzipSync } from 'fflate';
 import { GbaProvider, GbaContext } from './gbajs';
 import ReactGbaJs from './react/index';
-import { LucideGamepad2, UploadCloud, Pause, Play, Volume2, Monitor, Save, Download, Upload, Keyboard, RotateCcw, Sliders, Info, Server } from 'lucide-react';
+import { LucideGamepad2, UploadCloud, Pause, Play, Volume2, Save, Download, Upload, Keyboard, RotateCcw } from 'lucide-react';
 import { GameControls } from './components/Package/GameControls';
 import { Tokens } from './theme/Tokens';
-import { motion, AnimatePresence } from 'framer-motion';
+import { motion } from 'framer-motion';
 
 const DEFAULT_KEY_MAP = {
   LEFT: { code: 37, display: 'ArrowLeft' },

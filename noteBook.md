@@ -14,3 +14,5 @@
 - **[2026-06-22 13:48]**: Completed the premium Tabbed UI Dashboard with custom Keyboard Remapping and mobile layout constraints, enabling desktop shortcuts layout table and keyboard intercept mode.
 - **[2026-06-22 14:17]**: Optimized top header control panel and dashboard tabs for mobile layouts, preventing awkward squeezing or wrapping, and ensuring a beautifully aligned, stacked horizontal row flow.
 - **[2026-06-22 14:26]**: Fixed a session-reset bug where switching to 'Saves' or 'Keys' unmounted the active emulator container; redesigned play deck wrapper to toggle rendering via CSS 'display' properties to persist WebGL canvas state.
+- **[2026-06-22 14:38]**: Performed complete repository audit and cleanup; removed the unused `react-gbajs-master` source-origin folder and retired build-time `fix.ts` scripts, preserving only fully active files and compilation-safe assets.
+- **[2026-06-22 14:39]**: Audited main codebase and pruned unused components, stale React exports, and unclaimed Lucide & Framer Motion icon/animation imports to maintain lightweight builds.
