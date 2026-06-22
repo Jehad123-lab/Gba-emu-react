@@ -1,11 +1,21 @@
-<div align="center">
+# 🎮 React GBA Emulator (Swiss Design)
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Welcome to our highly refined and minimal GBA emulator designed with Swiss design principles in mind! It’s powered by WebAssembly and React rendering techniques.
 
-  <h1>Built with AI Studio</h2>
+## 📂 Directory Tree
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+* `src/` - All source code
+  * `components/` - Cleanly separated modular system
+    * `Core/` - Single atom components (e.g., `GameBtn.tsx` for D-pad/Action interaction).
+    * `Package/` - Formed sections (e.g., `DPad.tsx`, `ActionButtons.tsx`, `GameControls.tsx`).
+  * `emulator/` - Core GBA engine ported natively into JS.
+  * `theme/` - Swiss styling system mapped directly. (`Tokens.ts`).
+  * `App.tsx` - App composition. Emphasizes minimalism & high contrast.
+* `importmap.js` - External dependency tree loader (loads from esm.sh).
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## ✨ TLDR ELI10 Explanation
 
-</div>
+1. **Upload your Game**: It looks for `.gba` or `.zip`.
+2. **Play it**: The engine parses the bits like a tiny virtual console!
+3. **Controls**: Use on-screen touch D-Pads on mobile, or Keyboard on Desktop.
+4. **Swiss Touch**: Every padding, color, corner radius, and space adheres to strict multiplicative grids resulting in extreme visual premium elegance.

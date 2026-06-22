@@ -1,0 +1,7 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Comic+Neue:wght@400;700&family=Inter:wght@400;500;600;700&family=Victor+Mono:wght@400;500;600&display=swap');
+
+/* No Tailwind */
+body {
+  margin: 0;
+  background-color: #09090b;
+}
